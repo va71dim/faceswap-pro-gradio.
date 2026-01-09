@@ -1,0 +1,10 @@
+gradio>=4.12.0
+insightface==0.7.3
+onnxruntime        # дл€ CPU Spaces; если возьмЄшь GPU Space Ц можно сменить на onnxruntime-gpu
+opencv-python-headless
+gfpgan
+basicsr
+facexlib
+torch
+torchvision
+Pillow
